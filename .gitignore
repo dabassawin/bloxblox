@@ -1,0 +1,25 @@
+# Private planning materials and generated local backups
+/Claw Through Time game design document.pdf
+/Backups/
+/Build/
+/*.zip
+
+# Local Roblox Studio sessions and temporary test places
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm.lock
+*.rbxmx.lock
+*.studio-test.rbxl
+*.rbxl.autosave
+*.blend[0-9]*
+
+# Local tools and machine-specific settings
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini

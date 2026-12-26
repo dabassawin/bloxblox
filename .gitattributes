@@ -1,0 +1,9 @@
+* text=auto eol=lf
+Art/Manifest.json text eol=crlf
+*.rbxl binary
+*.rbxm binary
+*.blend binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.mp4 binary

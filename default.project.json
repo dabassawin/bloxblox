@@ -1,0 +1,17 @@
+{
+  "name": "Claw Through Time",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "CTT": { "$path": "src/shared" }
+    },
+    "ServerScriptService": {
+      "CTTServer": { "$path": "src/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "CTTClient": { "$path": "src/client" }
+      }
+    }
+  }
+}
